@@ -2,7 +2,7 @@
 
 Classifying IMDB movie reviews as positive or negative, and comparing three ways of turning text into numbers: **TF-IDF**, **Word2Vec** and **BERT embeddings**. All three use the same classifier (Logistic Regression), so the only thing that changes is the text representation.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Tanvir-h-simon/imdb-sentiment-analysis/blob/main/notebooks/imdb_sentiment.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1nCERCZpUT6YmK19AxXz36FrOoJ4ryVle)
 
 ## Results
 
